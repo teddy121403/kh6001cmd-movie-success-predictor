@@ -1,0 +1,26 @@
+# Virtual environments & Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# Exclude 5-Minute Viva & Demonstration Plan from Git tracking (keep local only)
+*Viva*
+Milestone_3_5_Minute_Viva_Plan.md
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.tex
+*.bib
